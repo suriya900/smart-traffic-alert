@@ -1,1 +1,5 @@
-# smart-traffic-alert
+<<<<<<< HEAD
+(local content)
+=======
+(remote content)
+>>>>>>> origin/main

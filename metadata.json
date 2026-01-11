@@ -1,0 +1,9 @@
+{
+  "name": "SmartTrafficAlertSystem",
+  "description": "Comprehensive traffic system with 25% threshold monitoring for Surya's Mettupalayam to GPTC commute.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
